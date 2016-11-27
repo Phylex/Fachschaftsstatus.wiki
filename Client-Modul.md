@@ -1,7 +1,12 @@
-# Tür Client
 
 * [NodeMCU](http://nodemcu.readthedocs.io/en/dev/)
 * Lua
-* Einfaches TCP basiertes Protokoll
-    + Client sagt `'OPEN'` oder `'CLOSED'`, wenn sich der Türstatus ändert
-    + wenn kein `'ACK'` zurück kommt, wird wiederholt
+
+* beim Boot wird `init.lua` ausgeführt
+    + delay fürs debuggen
+    + wifi starten
+    + `client` laden, der das door-Protokoll implementiert
+* `client.lua`
+    + 
+* `config.lua` für import in `init.lua`
+    + Configuration für wifi
